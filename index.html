@@ -28,7 +28,6 @@ fbq('track', 'PageView');
 <img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1943747559877963&ev=PageView&noscript=1">
 </noscript>
-<!-- FIN META PIXEL -->
 
 <style>
 * {
@@ -43,60 +42,54 @@ html, body {
   background: #000;
 }
 
-body {
-  overflow-x: hidden;
-}
-
-/* PORTADA COMPLETA */
+/* CONTENEDOR */
 
 .portada {
   width: 100%;
-  max-width: 100%;
-  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
   line-height: 0;
 }
 
+/* IMAGEN */
+
 .portada img {
   display: block;
-  width: 100%;
-  max-width: 100%;
   height: auto;
   object-fit: contain;
 }
 
-/* COMPUTADORAS */
+/* COMPUTADORA */
 
-@media (min-width: 901px) {
+@media (min-width: 768px) {
+
+  .portada img {
+    width: auto;
+    max-width: 100%;
+    max-height: calc(100vh - 90px);
+  }
+
+}
+
+/* CELULAR */
+
+@media (max-width: 767px) {
+
   .portada {
-    width: 100%;
+    min-height: auto;
+    display: block;
   }
 
   .portada img {
     width: 100%;
+    max-width: 100%;
     height: auto;
   }
+
 }
 
-/* TABLETS */
-
-@media (min-width: 601px) and (max-width: 900px) {
-  .portada {
-    width: 100%;
-  }
-}
-
-/* CELULARES */
-
-@media (max-width: 600px) {
-  .portada {
-    width: 100%;
-  }
-
-  .portada img {
-    width: 100%;
-    height: auto;
-  }
-}
 </style>
 </head>
 
