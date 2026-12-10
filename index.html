@@ -5,7 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>TIPSTER GADGET</title>
+<title>TIPSTER GADGET | Análisis Deportivo</title>
+
+<meta name="description" content="Únete gratis a TIPSTER GADGET y recibe análisis y pronósticos deportivos.">
 
 <meta name="facebook-domain-verification" content="9cy9wmw018pmpx0ai2k2v49av3qjek">
 
@@ -28,6 +30,7 @@ fbq('track', 'PageView');
 <img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1943747559877963&ev=PageView&noscript=1">
 </noscript>
+<!-- FIN META PIXEL -->
 
 <style>
 * {
@@ -49,7 +52,7 @@ body {
 .portada {
   position: relative;
   width: 100%;
-  max-width: 650px;
+  max-width: 1199px;
   margin: 0 auto;
   line-height: 0;
 }
@@ -60,14 +63,14 @@ body {
   height: auto;
 }
 
-/* BOTÓN TELEGRAM */
+/* BOTÓN DE TELEGRAM SOBRE LA IMAGEN */
 
 .boton-telegram {
   position: absolute;
-  left: 4%;
-  top: 85%;
-  width: 92%;
-  height: 10%;
+  left: 14.4%;
+  top: 57.3%;
+  width: 68.9%;
+  height: 10.5%;
   display: block;
   border-radius: 60px;
   z-index: 10;
@@ -77,14 +80,9 @@ body {
 
 .boton-telegram:focus-visible {
   outline: 3px solid white;
+  outline-offset: 4px;
 }
 
-@media (max-width: 650px) {
-  .portada {
-    width: 100%;
-    max-width: none;
-  }
-}
 </style>
 </head>
 
@@ -92,23 +90,26 @@ body {
 
 <main class="portada">
 
-<img
-src="./portada-tipster-movil.png"
-alt="TIPSTER GADGET - Análisis deportivo"
-fetchpriority="high"
->
+  <!-- IMAGEN COMPLETA ORIGINAL -->
 
-<a
-class="boton-telegram"
-href="https://telegram.me/+vyTEqg6xSpxmNWIx"
-target="_blank"
-rel="noopener noreferrer"
-aria-label="Unirme gratis a Telegram"
-onclick="fbq('trackCustom', 'TelegramJoinClick')">
-</a>
+  <img
+    src="./portada-tipster.webp"
+    alt="TIPSTER GADGET - Análisis deportivo profesional"
+    fetchpriority="high"
+  >
+
+  <!-- ENLACE INVISIBLE SOBRE EL BOTÓN AZUL -->
+
+  <a
+    class="boton-telegram"
+    href="https://telegram.me/+vyTEqg6xSpxmNWIx"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Unirme gratis a TIPSTER GADGET en Telegram"
+    onclick="fbq('trackCustom', 'TelegramJoinClick')">
+  </a>
 
 </main>
 
 </body>
 </html>
-
