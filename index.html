@@ -7,8 +7,6 @@
 
 <title>TIPSTER GADGET | Análisis Deportivo</title>
 
-<meta name="description" content="Únete gratis a TIPSTER GADGET y recibe análisis y pronósticos deportivos.">
-
 <meta name="facebook-domain-verification" content="9cy9wmw018pmpx0ai2k2v49av3qjek">
 
 <!-- META PIXEL -->
@@ -49,10 +47,11 @@ body {
   overflow-x: hidden;
 }
 
+/* PORTADA COMPLETA */
+
 .portada {
-  position: relative;
   width: 100%;
-  max-width: 1199px;
+  max-width: 100%;
   margin: 0 auto;
   line-height: 0;
 }
@@ -60,29 +59,44 @@ body {
 .portada img {
   display: block;
   width: 100%;
+  max-width: 100%;
   height: auto;
+  object-fit: contain;
 }
 
-/* BOTÓN DE TELEGRAM SOBRE LA IMAGEN */
+/* COMPUTADORAS */
 
-.boton-telegram {
-  position: absolute;
-  left: 14.4%;
-  top: 57.3%;
-  width: 68.9%;
-  height: 10.5%;
-  display: block;
-  border-radius: 60px;
-  z-index: 10;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
+@media (min-width: 901px) {
+  .portada {
+    width: 100%;
+  }
+
+  .portada img {
+    width: 100%;
+    height: auto;
+  }
 }
 
-.boton-telegram:focus-visible {
-  outline: 3px solid white;
-  outline-offset: 4px;
+/* TABLETS */
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .portada {
+    width: 100%;
+  }
 }
 
+/* CELULARES */
+
+@media (max-width: 600px) {
+  .portada {
+    width: 100%;
+  }
+
+  .portada img {
+    width: 100%;
+    height: auto;
+  }
+}
 </style>
 </head>
 
@@ -90,28 +104,16 @@ body {
 
 <main class="portada">
 
-  <!-- IMAGEN COMPLETA ORIGINAL -->
-
-  <img
-    src="./portada-tipster-web.webp"
-    alt="TIPSTER GADGET - Análisis deportivo profesional"
-    fetchpriority="high"
-  >
-
-  <!-- ENLACE INVISIBLE SOBRE EL BOTÓN AZUL -->
-
-  <a
-    class="boton-telegram"
-    href="https://telegram.me/+vyTEqg6xSpxmNWIx"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Unirme gratis a TIPSTER GADGET en Telegram"
-    onclick="fbq('trackCustom', 'TelegramJoinClick')">
-  </a>
+<img
+src="./portada-tipster-web.webp"
+alt="TIPSTER GADGET - Análisis deportivo profesional"
+fetchpriority="high"
+>
 
 </main>
 
 </body>
 </html>
+
 
 
