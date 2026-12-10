@@ -8,6 +8,8 @@
 
 <meta name="facebook-domain-verification" content="9cy9wmw018pmpx0ai2k2v49av3qjek">
 
+<meta name="description" content="TIPSTER GADGET. Análisis deportivo profesional, pronósticos y estadísticas diarias. Únete gratis a Telegram.">
+
 <!-- META PIXEL -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -27,8 +29,10 @@ fbq('track', 'PageView');
 <img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1943747559877963&ev=PageView&noscript=1">
 </noscript>
+<!-- FIN META PIXEL -->
 
 <style>
+
 * {
   margin: 0;
   padding: 0;
@@ -50,7 +54,7 @@ body {
 .poster {
   position: relative;
   width: 100%;
-  max-width: 750px;
+  max-width: 706px;
   margin: 0 auto;
   line-height: 0;
 }
@@ -61,106 +65,131 @@ body {
   height: auto;
 }
 
-/* BOTÓN ANIMADO SOBRE LA IMAGEN */
+/* BOTÓN TELEGRAM CLICABLE */
 
 .telegram-overlay {
   position: absolute;
-  left: 1.2%;
-  top: 85.4%;
-  width: 97.6%;
-  height: 13.4%;
-  border-radius: 100px;
+
+  /* POSICIÓN EXACTA SOBRE EL BOTÓN DE LA IMAGEN */
+  left: 1.5%;
+  top: 74.6%;
+  width: 97%;
+  height: 10.3%;
+
   display: block;
-  z-index: 5;
+  border-radius: 100px;
+  z-index: 10;
+
   text-decoration: none;
   cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
 
-/* PULSO Y RESPLANDOR */
+/* ANIMACIÓN DE PULSO */
 
 .telegram-overlay::before {
   content: "";
   position: absolute;
   inset: 0;
-  border: 3px solid rgba(255,255,255,.95);
+
+  border: 2px solid rgba(255,255,255,.9);
   border-radius: inherit;
-  box-shadow:
-    0 0 15px #008cff,
-    0 0 30px rgba(0,140,255,.8);
-  animation: telegramPulse 1.8s infinite ease-in-out;
+
+  animation: pulsoTelegram 1.8s infinite ease-in-out;
 }
 
-/* EFECTO DE BRILLO */
+/* RESPLANDOR AZUL */
 
 .telegram-overlay::after {
   content: "";
   position: absolute;
   inset: -5px;
+
+  border: 2px solid rgba(0,150,255,.7);
   border-radius: inherit;
-  border: 2px solid rgba(0,170,255,.7);
-  animation: telegramGlow 1.8s infinite ease-in-out;
+
+  animation: brilloTelegram 1.8s infinite ease-in-out;
 }
 
-@keyframes telegramPulse {
+/* MOVIMIENTO */
+
+@keyframes pulsoTelegram {
+
   0%, 100% {
     transform: scale(1);
-    opacity: .85;
-    box-shadow: 0 0 12px #008cff;
+    box-shadow: 0 0 12px rgba(0,140,255,.6);
   }
 
   50% {
     transform: scale(1.025);
-    opacity: 1;
     box-shadow:
-      0 0 25px #008cff,
-      0 0 45px rgba(0,140,255,.8);
+      0 0 22px #008cff,
+      0 0 38px rgba(0,140,255,.8);
   }
+
 }
 
-@keyframes telegramGlow {
+@keyframes brilloTelegram {
+
   0%, 100% {
-    opacity: .25;
+    opacity: .3;
     transform: scale(1);
   }
 
   50% {
-    opacity: .9;
+    opacity: 1;
     transform: scale(1.035);
   }
+
 }
 
 /* EFECTO AL PASAR EL CURSOR */
 
 .telegram-overlay:hover::before {
   box-shadow:
-    0 0 30px #009dff,
-    0 0 55px #006eff;
+    0 0 25px #008cff,
+    0 0 45px #006eff;
 }
 
 /* CELULARES */
 
 @media (max-width: 600px) {
+
   .poster {
     width: 100%;
   }
 
   .telegram-overlay {
-    left: 1.2%;
-    top: 85.4%;
-    width: 97.6%;
-    height: 13.4%;
+    left: 1.5%;
+    top: 74.6%;
+    width: 97%;
+    height: 10.3%;
   }
+
 }
 
-/* RESPETAR PREFERENCIA DE MENOS ANIMACIÓN */
+/* COMPUTADORAS */
+
+@media (min-width: 601px) {
+
+  .poster {
+    width: 100%;
+    max-width: 706px;
+  }
+
+}
+
+/* ACCESIBILIDAD */
 
 @media (prefers-reduced-motion: reduce) {
+
   .telegram-overlay::before,
   .telegram-overlay::after {
     animation: none;
   }
+
 }
+
 </style>
 </head>
 
@@ -168,13 +197,15 @@ body {
 
 <main class="poster">
 
+  <!-- PORTADA ACTUALIZADA -->
+
   <img
     src="./tipster-gadget-boton-y-franja-verde-abajo.webp"
     alt="TIPSTER GADGET - Análisis deportivo profesional"
     fetchpriority="high"
   >
 
-  <!-- BOTÓN TELEGRAM CLICABLE Y ANIMADO -->
+  <!-- BOTÓN ANIMADO Y ENLACE A TELEGRAM -->
 
   <a
     href="https://telegram.me/+vyTEqg6xSpxmNWIx"
@@ -182,8 +213,10 @@ body {
     id="joinTelegram"
     target="_blank"
     rel="noopener noreferrer"
-    aria-label="Únete gratis al canal de Telegram"
-    onclick="if(typeof fbq === 'function') { fbq('trackCustom', 'TelegramJoinClick'); }"
+    aria-label="Únete gratis a TIPSTER GADGET en Telegram"
+    onclick="if(typeof fbq === 'function') {
+      fbq('trackCustom', 'TelegramJoinClick');
+    }"
   ></a>
 
 </main>
