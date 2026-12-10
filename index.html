@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>TIPSTER GADGET | Análisis Deportivo</title>
 
 <meta name="facebook-domain-verification" content="9cy9wmw018pmpx0ai2k2v49av3qjek">
@@ -40,37 +41,124 @@ html, body {
   background: #000;
 }
 
-/* COMPUTADORA */
-@media (min-width: 768px) {
-  .portada {
-    width: 100%;
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 15px;
+body {
+  overflow-x: hidden;
+}
+
+/* CONTENEDOR DE PORTADA */
+
+.poster {
+  position: relative;
+  width: 100%;
+  max-width: 750px;
+  margin: 0 auto;
+  line-height: 0;
+}
+
+.poster img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* BOTÓN ANIMADO SOBRE LA IMAGEN */
+
+.telegram-overlay {
+  position: absolute;
+  left: 1.2%;
+  top: 85.4%;
+  width: 97.6%;
+  height: 13.4%;
+  border-radius: 100px;
+  display: block;
+  z-index: 5;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* PULSO Y RESPLANDOR */
+
+.telegram-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 3px solid rgba(255,255,255,.95);
+  border-radius: inherit;
+  box-shadow:
+    0 0 15px #008cff,
+    0 0 30px rgba(0,140,255,.8);
+  animation: telegramPulse 1.8s infinite ease-in-out;
+}
+
+/* EFECTO DE BRILLO */
+
+.telegram-overlay::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
+  border-radius: inherit;
+  border: 2px solid rgba(0,170,255,.7);
+  animation: telegramGlow 1.8s infinite ease-in-out;
+}
+
+@keyframes telegramPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: .85;
+    box-shadow: 0 0 12px #008cff;
   }
 
-  .portada img {
-    display: block;
-    height: 85vh;
-    width: auto;
-    max-width: 100%;
-    object-fit: contain;
+  50% {
+    transform: scale(1.025);
+    opacity: 1;
+    box-shadow:
+      0 0 25px #008cff,
+      0 0 45px rgba(0,140,255,.8);
   }
 }
 
-/* CELULAR */
-@media (max-width: 767px) {
-  .portada {
-    width: 100%;
-    padding: 0;
+@keyframes telegramGlow {
+  0%, 100% {
+    opacity: .25;
+    transform: scale(1);
   }
 
-  .portada img {
-    display: block;
+  50% {
+    opacity: .9;
+    transform: scale(1.035);
+  }
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+
+.telegram-overlay:hover::before {
+  box-shadow:
+    0 0 30px #009dff,
+    0 0 55px #006eff;
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+  .poster {
     width: 100%;
-    height: auto;
+  }
+
+  .telegram-overlay {
+    left: 1.2%;
+    top: 85.4%;
+    width: 97.6%;
+    height: 13.4%;
+  }
+}
+
+/* RESPETAR PREFERENCIA DE MENOS ANIMACIÓN */
+
+@media (prefers-reduced-motion: reduce) {
+  .telegram-overlay::before,
+  .telegram-overlay::after {
+    animation: none;
   }
 }
 </style>
@@ -78,11 +166,26 @@ html, body {
 
 <body>
 
-<main class="portada">
+<main class="poster">
+
   <img
-    src="./portada-tipster-web.webp"
+    src="./tipster-gadget-boton-unico-sin-franja.webp"
     alt="TIPSTER GADGET - Análisis deportivo profesional"
-    fetchpriority="high">
+    fetchpriority="high"
+  >
+
+  <!-- BOTÓN TELEGRAM CLICABLE Y ANIMADO -->
+
+  <a
+    href="https://telegram.me/+vyTEqg6xSpxmNWIx"
+    class="telegram-overlay"
+    id="joinTelegram"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Únete gratis al canal de Telegram"
+    onclick="if(typeof fbq === 'function') { fbq('trackCustom', 'TelegramJoinClick'); }"
+  ></a>
+
 </main>
 
 </body>
