@@ -7,14 +7,9 @@
 
 <title>TIPSTER GADGET | Análisis Deportivo</title>
 
-<meta name="description" content="Únete gratis a TIPSTER GADGET. Análisis deportivo, estadísticas y pronósticos diarios.">
+<meta name="description" content="Únete gratis a TIPSTER GADGET y recibe análisis y pronósticos deportivos.">
 
-<meta name="facebook-domain-verification" content="9cy9wmw018pmpx0ai2k2v49av3qjek" />
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<meta name="facebook-domain-verification" content="9cy9wmw018pmpx0ai2k2v49av3qjek">
 
 <!-- META PIXEL -->
 <script>
@@ -33,637 +28,84 @@ fbq('track', 'PageView');
 
 <noscript>
 <img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1943747559877963&ev=PageView&noscript=1"/>
+src="https://www.facebook.com/tr?id=1943747559877963&ev=PageView&noscript=1">
 </noscript>
 <!-- FIN META PIXEL -->
 
 <style>
-
-:root {
-  --verde: #aaff00;
-  --verde2: #65bd00;
-  --azul: #087de5;
-  --negro: #050a08;
-  --blanco: #ffffff;
-}
-
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
+html, body {
+  width: 100%;
+  min-height: 100%;
+  background: #000;
 }
 
 body {
-  font-family: 'Montserrat', sans-serif;
-  background: var(--negro);
-  color: var(--blanco);
   overflow-x: hidden;
 }
 
-/* PORTADA */
-
-.hero {
+.portada {
   position: relative;
-  min-height: 720px;
-  display: flex;
-  align-items: center;
-  overflow: hidden;
-  background:
-    linear-gradient(90deg,
-    rgba(0,8,5,.97) 0%,
-    rgba(0,8,5,.88) 48%,
-    rgba(0,8,5,.35) 100%),
-    url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=1800&q=85');
-
-  background-size: cover;
-  background-position: center;
-}
-
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(
-    circle at 15% 20%,
-    rgba(140,255,0,.15),
-    transparent 40%
-  );
-  pointer-events: none;
-}
-
-.container {
   width: 100%;
-  max-width: 1200px;
-  margin: auto;
-  padding: 45px 25px;
-  position: relative;
-  z-index: 2;
+  max-width: 1600px;
+  margin: 0 auto;
+  line-height: 0;
 }
 
-.main-grid {
-  display: grid;
-  grid-template-columns: 1.2fr .8fr;
-  align-items: center;
-  gap: 20px;
-}
-
-/* LOGO Y TITULO */
-
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 18px;
-  margin-bottom: 22px;
-}
-
-.logo {
-  width: 105px;
-  height: 105px;
-  border: 3px solid var(--verde);
-  border-radius: 50%;
-  object-fit: cover;
-  box-shadow: 0 0 22px rgba(170,255,0,.3);
-}
-
-.brand-text h1 {
-  font-size: clamp(35px,5vw,65px);
-  line-height: .98;
-  font-weight: 900;
-  font-style: italic;
-  letter-spacing: -2px;
-}
-
-.brand-text h1 span {
-  color: var(--verde);
-}
-
-.brand-text p {
-  display: inline-block;
-  border: 1px solid var(--verde);
-  border-radius: 30px;
-  padding: 7px 14px;
-  margin-top: 12px;
-  color: var(--blanco);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1px;
-}
-
-/* PRESENTACION */
-
-.description {
-  font-size: 16px;
-  line-height: 1.65;
-  color: #eeeeee;
-  margin: 25px 0 20px;
-  max-width: 590px;
-}
-
-.benefits {
-  display: flex;
-  flex-direction: column;
-  gap: 13px;
-  margin-bottom: 27px;
-}
-
-.benefit {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  font-size: 15px;
-  font-weight: 700;
-}
-
-.check {
-  width: 27px;
-  height: 27px;
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--verde2);
-  color: white;
-  border-radius: 50%;
-  font-weight: 900;
-}
-
-/* SUSCRIPTORES */
-
-.members {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  margin: 25px 0;
-  padding: 15px 20px;
-  border: 1px solid rgba(170,255,0,.4);
-  background: rgba(170,255,0,.07);
-  border-radius: 13px;
-  max-width: 380px;
-}
-
-.members-icon {
-  font-size: 35px;
-}
-
-.members strong {
+.portada img {
   display: block;
-  font-size: 34px;
-  color: var(--verde);
-  font-weight: 900;
-}
-
-.members span {
-  font-size: 11px;
-  color: #ddd;
-  font-weight: 700;
-}
-
-/* BOTONES */
-
-.cta {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  width: fit-content;
-  max-width: 100%;
-  padding: 17px 26px;
-  background: linear-gradient(135deg,#159fff,#0057d9);
-  color: white;
-  text-decoration: none;
-  font-size: 15px;
-  font-weight: 900;
-  border-radius: 50px;
-  border: 2px solid white;
-  box-shadow: 0 0 25px rgba(0,145,255,.35);
-  transition: .25s;
-  text-align: center;
-}
-
-.cta:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 0 35px rgba(0,145,255,.65);
-}
-
-.cta img {
-  width: 25px;
-  height: 25px;
-}
-
-.note {
-  color: #aaa;
-  font-size: 11px;
-  margin-top: 13px;
-}
-
-/* DETECTIVE */
-
-.detective {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  position: relative;
-}
-
-.detective img {
   width: 100%;
-  max-width: 440px;
-  height: 530px;
-  object-fit: contain;
-  filter: drop-shadow(0 0 28px rgba(0,0,0,.7));
-  border-radius: 20px;
+  height: auto;
 }
 
-/* SECCION DE SERVICIOS */
+/* BOTÓN TRANSPARENTE SOBRE EL BOTÓN AZUL */
 
-.services {
-  padding: 55px 20px;
-  background: linear-gradient(180deg,#08100a,#050805);
-  border-top: 2px solid var(--verde2);
-  border-bottom: 1px solid rgba(170,255,0,.3);
+.boton-telegram {
+  position: absolute;
+  left: 14%;
+  top: 58.5%;
+  width: 72%;
+  height: 11.5%;
+  display: block;
+  border-radius: 60px;
+  cursor: pointer;
+  z-index: 5;
 }
 
-.services-inner {
-  max-width: 1100px;
-  margin: auto;
+/* ACCESIBILIDAD */
+
+.boton-telegram:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 4px;
 }
-
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(3,1fr);
-  gap: 20px;
-}
-
-.service {
-  text-align: center;
-  padding: 28px 18px;
-  border-right: 1px solid rgba(170,255,0,.25);
-}
-
-.service:last-child {
-  border-right: none;
-}
-
-.service-icon {
-  font-size: 43px;
-  margin-bottom: 13px;
-}
-
-.service h3 {
-  color: var(--verde);
-  font-size: 17px;
-  margin-bottom: 12px;
-  font-weight: 900;
-}
-
-.service p {
-  color: #c5c5c5;
-  font-size: 13px;
-  line-height: 1.7;
-}
-
-/* INVITACION FINAL */
-
-.final {
-  text-align: center;
-  padding: 65px 20px;
-  background:
-    radial-gradient(ellipse at center,
-    rgba(120,200,0,.15),
-    transparent 70%);
-}
-
-.final h2 {
-  font-size: clamp(25px,5vw,39px);
-  font-weight: 900;
-  margin-bottom: 15px;
-}
-
-.final h2 span {
-  color: var(--verde);
-}
-
-.final p {
-  color: #ccc;
-  font-size: 14px;
-  line-height: 1.7;
-  margin-bottom: 25px;
-}
-
-.final .cta {
-  margin: auto;
-}
-
-/* PIE DE PAGINA */
-
-footer {
-  background: #030503;
-  border-top: 1px solid #222;
-  padding: 25px 15px;
-  text-align: center;
-  color: #888;
-  font-size: 11px;
-  line-height: 1.8;
-}
-
-/* MOVILES */
-
-@media(max-width:800px) {
-
-  .hero {
-    min-height: auto;
-    background-position: center;
-  }
-
-  .main-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .brand {
-    justify-content: center;
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .brand-text h1 {
-    font-size: 43px;
-  }
-
-  .description {
-    text-align: center;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .members {
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .benefits {
-    max-width: 400px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .cta {
-    margin-left: auto;
-    margin-right: auto;
-    width: 100%;
-    font-size: 13px;
-    padding: 17px 12px;
-  }
-
-  .detective img {
-    height: 390px;
-    max-width: 350px;
-  }
-
-  .services-grid {
-    grid-template-columns: 1fr;
-    gap: 5px;
-  }
-
-  .service {
-    border-right: none;
-    border-bottom: 1px solid rgba(170,255,0,.2);
-  }
-
-}
-
-@media(max-width:380px) {
-
-  .brand-text h1 {
-    font-size: 35px;
-  }
-
-  .logo {
-    width: 90px;
-    height: 90px;
-  }
-
-  .detective img {
-    height: 320px;
-  }
-
-}
-
 </style>
 </head>
 
 <body>
 
-<!-- PORTADA PRINCIPAL -->
-
-<section class="hero">
-
-<div class="container">
-
-<div class="main-grid">
-
-<div class="content">
-
-<div class="brand">
+<main class="portada">
 
 <img
-class="logo"
-src="https://i.imgur.com/R8u77il.jpeg"
-alt="Logo TIPSTER GADGET">
-
-<div class="brand-text">
-
-<h1>
-TIPSTER<br>
-<span>GADGET</span>
-</h1>
-
-<p>ANÁLISIS DEPORTIVO PROFESIONAL</p>
-
-</div>
-
-</div>
-
-<p class="description">
-Analista profesional con más de 5 años de experiencia
-en el mercado deportivo. Estudiamos estadísticas,
-tendencias y rendimiento para compartir nuestros análisis.
-</p>
-
-<div class="benefits">
-
-<div class="benefit">
-<span class="check">✓</span>
-Pronósticos y análisis diarios
-</div>
-
-<div class="benefit">
-<span class="check">✓</span>
-Estadísticas deportivas
-</div>
-
-<div class="benefit">
-<span class="check">✓</span>
-Fútbol, baloncesto, béisbol y más
-</div>
-
-<div class="benefit">
-<span class="check">✓</span>
-Comunidad en Telegram
-</div>
-
-</div>
-
-<div class="members">
-
-<div class="members-icon">👥</div>
-
-<div>
-<strong>8.000+</strong>
-<span>SUSCRIPTORES EN TELEGRAM</span>
-</div>
-
-</div>
+src="portada-tipster.webp"
+alt="TIPSTER GADGET - Análisis deportivo profesional y comunidad de Telegram"
+fetchpriority="high">
 
 <a
-class="cta"
-href="https://t.me/+ZIvF-xvqICY0Mzkx"
+class="boton-telegram"
+href="https://telegram.me/+vyTEqg6xSpxmNWIx"
 target="_blank"
 rel="noopener noreferrer"
+aria-label="Unirme gratis al canal de Telegram"
 onclick="fbq('trackCustom', 'TelegramJoinClick')">
-
-<img
-src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg"
-alt="Telegram">
-
-ÚNETE GRATIS A NUESTRO TELEGRAM
-
 </a>
 
-<p class="note">
-Acceso gratuito a nuestra comunidad deportiva.
-</p>
-
-</div>
-
-<!-- IMAGEN DEL DETECTIVE -->
-
-<div class="detective">
-
-<img
-src="detective-tipster.jpeg"
-alt="Detective TIPSTER GADGET">
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- SERVICIOS -->
-
-<section class="services">
-
-<div class="services-inner">
-
-<div class="services-grid">
-
-<div class="service">
-
-<div class="service-icon">🎯</div>
-
-<h3>ANÁLISIS PROFESIONAL</h3>
-
-<p>
-Estudio de datos, estadísticas y rendimiento
-de los equipos.
-</p>
-
-</div>
-
-<div class="service">
-
-<div class="service-icon">📊</div>
-
-<h3>PRONÓSTICOS DIARIOS</h3>
-
-<p>
-Análisis de oportunidades en los
-principales eventos deportivos.
-</p>
-
-</div>
-
-<div class="service">
-
-<div class="service-icon">🏆</div>
-
-<h3>MULTIDEPORTE</h3>
-
-<p>
-Fútbol, baloncesto, béisbol y
-otras disciplinas deportivas.
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- SEGUNDA INVITACION -->
-
-<section class="final">
-
-<h2>
-¡SÉ PARTE DE LA <span>COMUNIDAD!</span>
-</h2>
-
-<p>
-Únete gratis a TIPSTER GADGET y recibe nuestros
-análisis y pronósticos deportivos en Telegram.
-</p>
-
-<a
-class="cta"
-href="https://t.me/+ZIvF-xvqICY0Mzkx"
-target="_blank"
-rel="noopener noreferrer"
-onclick="fbq('trackCustom', 'TelegramJoinClick')">
-
-<img
-src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg"
-alt="Telegram">
-
-UNIRME GRATIS AL CANAL
-
-</a>
-
-</section>
-
-
-<!-- PIE DE PAGINA -->
-
-<footer>
-
-© 2026 TIPSTER GADGET - Todos los derechos reservados.
-
-<br>
-
-Contenido informativo y de entretenimiento.
-Las apuestas deportivas implican riesgos económicos.
-Participa responsablemente y solo si eres mayor de edad.
-
-</footer>
+</main>
 
 </body>
 </html>
+
