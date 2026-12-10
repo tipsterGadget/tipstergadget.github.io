@@ -4,7 +4,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>TIPSTER GADGET | Análisis Deportivo</title>
 
 <meta name="facebook-domain-verification" content="9cy9wmw018pmpx0ai2k2v49av3qjek">
@@ -42,71 +41,52 @@ html, body {
   background: #000;
 }
 
-/* CONTENEDOR */
-
-.portada {
-  width: 100%;
-  min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  line-height: 0;
-}
-
-/* IMAGEN */
-
-.portada img {
-  display: block;
-  height: auto;
-  object-fit: contain;
-}
-
 /* COMPUTADORA */
-
 @media (min-width: 768px) {
-
-  .portada img {
-    width: auto;
-    max-width: 100%;
-    max-height: calc(100vh - 90px);
+  .portada {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
   }
 
+  .portada img {
+    display: block;
+    height: 85vh;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+  }
 }
 
 /* CELULAR */
-
 @media (max-width: 767px) {
-
   .portada {
-    min-height: auto;
-    display: block;
+    width: 100%;
+    padding: 0;
   }
 
   .portada img {
+    display: block;
     width: 100%;
-    max-width: 100%;
     height: auto;
   }
-
 }
-
 </style>
 </head>
 
 <body>
 
 <main class="portada">
-
-<img
-src="./portada-tipster-web.webp"
-alt="TIPSTER GADGET - Análisis deportivo profesional"
-fetchpriority="high"
->
-
+  <img
+    src="./portada-tipster-web.webp"
+    alt="TIPSTER GADGET - Análisis deportivo profesional"
+    fetchpriority="high">
 </main>
 
 </body>
 </html>
-
 
 
