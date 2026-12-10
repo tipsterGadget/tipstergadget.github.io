@@ -5,9 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>TIPSTER GADGET | Análisis Deportivo</title>
-
-<meta name="description" content="Únete gratis a TIPSTER GADGET y recibe análisis y pronósticos deportivos.">
+<title>TIPSTER GADGET</title>
 
 <meta name="facebook-domain-verification" content="9cy9wmw018pmpx0ai2k2v49av3qjek">
 
@@ -30,7 +28,6 @@ fbq('track', 'PageView');
 <img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1943747559877963&ev=PageView&noscript=1">
 </noscript>
-<!-- FIN META PIXEL -->
 
 <style>
 * {
@@ -46,68 +43,103 @@ html, body {
 }
 
 body {
+  font-family: Arial, sans-serif;
   overflow-x: hidden;
 }
 
-.portada {
-  position: relative;
+.contenedor {
   width: 100%;
-  max-width: 1199px;
+  max-width: 900px;
   margin: 0 auto;
-  line-height: 0;
+  background: #000;
+  text-align: center;
 }
 
-.portada img {
+.portada {
   display: block;
   width: 100%;
   height: auto;
 }
 
-/* BOTÓN DE TELEGRAM SOBRE LA IMAGEN */
+/* BOTÓN TELEGRAM */
 
 .boton-telegram {
-  position: absolute;
-  left: 14.4%;
-  top: 57.3%;
-  width: 68.9%;
-  height: 10.5%;
-  display: block;
-  border-radius: 60px;
-  z-index: 10;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 90%;
+  max-width: 550px;
+  margin: 18px auto 25px;
+  padding: 19px 15px;
+  background: linear-gradient(135deg, #159fff, #0057d9);
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 900;
+  border: 2px solid white;
+  border-radius: 50px;
+  box-shadow: 0 0 25px rgba(0,145,255,.4);
 }
 
-.boton-telegram:focus-visible {
-  outline: 3px solid white;
-  outline-offset: 4px;
+.boton-telegram img {
+  width: 25px;
+  height: 25px;
 }
 
+.boton-telegram:active {
+  transform: scale(.97);
+}
+
+/* AJUSTES PARA CELULARES */
+
+@media (max-width: 600px) {
+
+  .contenedor {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .portada {
+    width: 100%;
+    height: auto;
+  }
+
+  .boton-telegram {
+    width: 92%;
+    margin: 12px auto 20px;
+    padding: 17px 10px;
+    font-size: 14px;
+  }
+}
 </style>
 </head>
 
 <body>
 
-<main class="portada">
+<main class="contenedor">
 
-  <!-- IMAGEN COMPLETA ORIGINAL -->
+<img
+class="portada"
+src="./portada-tipster.webp"
+alt="TIPSTER GADGET - Análisis deportivo"
+fetchpriority="high"
+>
 
-  <img
-    src="./portada-tipster.webp"
-    alt="TIPSTER GADGET - Análisis deportivo profesional"
-    fetchpriority="high"
-  >
+<a
+class="boton-telegram"
+href="https://telegram.me/+vyTEqg6xSpxmNWIx"
+target="_blank"
+rel="noopener noreferrer"
+onclick="fbq('trackCustom', 'TelegramJoinClick')">
 
-  <!-- ENLACE INVISIBLE SOBRE EL BOTÓN AZUL -->
+<img
+src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg"
+alt="Telegram">
 
-  <a
-    class="boton-telegram"
-    href="https://telegram.me/+vyTEqg6xSpxmNWIx"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Unirme gratis a TIPSTER GADGET en Telegram"
-    onclick="fbq('trackCustom', 'TelegramJoinClick')">
-  </a>
+ÚNETE GRATIS A NUESTRO TELEGRAM
+
+</a>
 
 </main>
 
