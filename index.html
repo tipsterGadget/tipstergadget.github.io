@@ -33,7 +33,6 @@ src="https://www.facebook.com/tr?id=1943747559877963&ev=PageView&noscript=1">
 <!-- FIN META PIXEL -->
 
 <style>
-
 * {
   margin: 0;
   padding: 0;
@@ -48,16 +47,14 @@ html, body {
 
 body {
   overflow-x: hidden;
-  font-family: Arial, sans-serif;
 }
 
 .portada {
   position: relative;
   width: 100%;
-  max-width: 1170px;
+  max-width: 1199px;
   margin: 0 auto;
   line-height: 0;
-  background: #000;
 }
 
 .portada img {
@@ -66,40 +63,24 @@ body {
   height: auto;
 }
 
-/* BOTÓN INTERACTIVO DE TELEGRAM */
+/* BOTÓN DE TELEGRAM SOBRE LA IMAGEN */
 
 .boton-telegram {
   position: absolute;
-
-  left: 14%;
-  top: 59%;
-  width: 72%;
+  left: 14.4%;
+  top: 57.3%;
+  width: 68.9%;
   height: 10.5%;
-
   display: block;
   border-radius: 60px;
-
-  cursor: pointer;
   z-index: 10;
-
+  cursor: pointer;
   -webkit-tap-highlight-color: transparent;
 }
-
-/* INDICADOR DE FOCO */
 
 .boton-telegram:focus-visible {
   outline: 3px solid white;
   outline-offset: 4px;
-}
-
-/* MENSAJE SI NO CARGA LA IMAGEN */
-
-.error-imagen {
-  display: none;
-  color: white;
-  text-align: center;
-  padding: 30px;
-  line-height: 1.5;
 }
 
 </style>
@@ -109,39 +90,26 @@ body {
 
 <main class="portada">
 
-  <!-- PORTADA COMPLETA -->
+  <!-- IMAGEN COMPLETA ORIGINAL -->
 
   <img
-    id="imagenPortada"
-    src="./portada-tipster.png"
+    src="./portada-tipster.webp"
     alt="TIPSTER GADGET - Análisis deportivo profesional"
     fetchpriority="high"
   >
 
-  <!-- BOTÓN TRANSPARENTE SOBRE EL BOTÓN AZUL -->
+  <!-- ENLACE INVISIBLE SOBRE EL BOTÓN AZUL -->
 
   <a
     class="boton-telegram"
     href="https://telegram.me/+vyTEqg6xSpxmNWIx"
     target="_blank"
     rel="noopener noreferrer"
-    aria-label="Unirme gratis al canal de Telegram"
+    aria-label="Unirme gratis a TIPSTER GADGET en Telegram"
     onclick="fbq('trackCustom', 'TelegramJoinClick')">
   </a>
 
-  <div id="errorImagen" class="error-imagen">
-    No se pudo cargar la portada.
-    Comprueba que portada-tipster.png esté en la misma carpeta que index.html.
-  </div>
-
 </main>
-
-<script>
-document.getElementById('imagenPortada').onerror = function() {
-  this.style.display = 'none';
-  document.getElementById('errorImagen').style.display = 'block';
-};
-</script>
 
 </body>
 </html>
